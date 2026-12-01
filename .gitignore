@@ -1,0 +1,11 @@
+node_modules/
+server/node_modules/
+__pycache__/
+dist/
+*.tsbuildinfo
+.env
+.env.local
+server/.env
+playwright-report/
+test-results/
+.qa/
