@@ -122,7 +122,7 @@ export function Shell({ route, children }: { route: Route; children: ReactNode }
             </button>
             <a
               className="icon-button github-header-icon"
-              href="https://github.com/HollyMollyyou/AI-ATS"
+              href="https://github.com/ProfessionalBhavesh/ATS_JOBSEEKERS"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="View on GitHub"

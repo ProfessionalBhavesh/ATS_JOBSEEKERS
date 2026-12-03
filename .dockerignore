@@ -1,0 +1,13 @@
+node_modules
+server/node_modules
+dist
+.env
+.env.local
+server/.env
+server/__pycache__
+playwright-report
+test-results
+uploads
+*.png
+.git
+Info.text

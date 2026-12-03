@@ -1,3 +1,13 @@
+---
+title: ATS Buddy
+emoji: 📄
+colorFrom: gray
+colorTo: yellow
+sdk: docker
+app_port: 3005
+pinned: false
+---
+
 # ATS Buddy
 
 A little clarity for your next career move. A complete, responsive React 19 + TypeScript frontend for private resume-readiness checks, role alignment, job discovery, and skill-gap analysis.

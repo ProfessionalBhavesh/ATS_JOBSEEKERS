@@ -1,4 +1,5 @@
 import dotenv from 'dotenv';
+import fs from 'node:fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import express from 'express';
@@ -952,6 +953,19 @@ app.get('/api/health', async (_req, res) => {
     port: PORT,
   });
 });
+
+// ── SERVE BUILT FRONTEND IN SINGLE-URL PRODUCTION MODE ──
+const distDir = path.resolve(__dirname, '../dist');
+const distIndex = path.join(distDir, 'index.html');
+if (fs.existsSync(distIndex)) {
+  app.use(express.static(distDir));
+  app.get('*', (req, res) => {
+    if (req.path.startsWith('/api')) {
+      return res.status(404).json({ error: 'API route not found' });
+    }
+    return res.sendFile(distIndex);
+  });
+}
 
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`\n======================================================`);
